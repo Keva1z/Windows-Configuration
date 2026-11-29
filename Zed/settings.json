@@ -1,0 +1,150 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "buffer_font_family": "Maple Mono",
+  "cli_default_open_behavior": "existing_window",
+  "agent": {
+    "play_sound_when_agent_done": "always",
+    "threads_sidebar": {
+      "auto_open": false,
+      "default_width": 300.0,
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "icon_theme": "Catppuccin Mocha Monochrome",
+  "git": {
+    "auto_fetch": {
+      "enabled": true,
+    },
+  },
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "bottom_dock_layout": "contained",
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false,
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_diagnostics": "errors",
+  },
+  "close_on_file_delete": true,
+  "title_bar": {
+    "show_branch_status_icon": false,
+  },
+  "search": {
+    "button": true,
+  },
+  "edit_predictions": {
+    "button": true,
+  },
+  "terminal": {
+    "cursor_shape": "bar",
+    "shell": {
+      "with_arguments": {
+        "title_override": "Git Bash",
+        "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+        "args": ["--login", "-i"],
+      },
+    },
+    "button": false,
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": false,
+    "cursor_position_button": false,
+  },
+  "inlay_hints": {
+    "show_background": false,
+    "show_other_hints": false,
+    "show_parameter_hints": true,
+    "show_value_hints": false,
+    "show_type_hints": true,
+    "enabled": true,
+  },
+  "format_on_save": "modifications_if_available",
+  "toolbar": {
+    "selections_menu": true,
+    "code_actions": false,
+    "agent_review": false,
+    "quick_actions": true,
+    "breadcrumbs": false,
+  },
+  "gutter": {
+    "line_numbers": true,
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000,
+    },
+  },
+  "show_wrap_guides": true,
+  "current_line_highlight": "all",
+  "cursor_animation": {
+    "enabled": true,
+  },
+  "buffer_font_weight": 400.0,
+  "buffer_line_height": "comfortable",
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": true,
+  },
+  "reveal_if_open": true,
+  "collaboration_panel": {
+    "button": false,
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "hidden_files": ["__pycache__"],
+  "project_panel": {
+    "hide_hidden": true,
+    "hide_root": true,
+    "indent_guides": {
+      "show": "always",
+    },
+    "auto_reveal_entries": true,
+    "auto_fold_dirs": true,
+    "git_status_indicator": false,
+    "bold_folder_labels": false,
+    "entry_spacing": "comfortable",
+    "folder_indicator": "icon",
+    "button": true,
+    "dock": "left",
+    "show_diagnostics": "all",
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "base_keymap": "Zed",
+  "ui_font_size": 18.0,
+  "buffer_font_size": 15.0,
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Catppuccin Mocha",
+  },
+  "languages": {
+    "Python": {
+      "language_servers": ["ty", "ruff", "!basedpyright"],
+      "code_actions_on_format": { "source.organizeImports.ruff": true },
+      "formatter": { "language_server": { "name": "ruff" } },
+    },
+  },
+  "preview_tabs": {
+    "enabled": false,
+  },
+  "auto_install_extensions": {
+    "Catppuccin": true,
+    "Catppuccin Icons": true,
+    "Dockerfile": true,
+  },
+}

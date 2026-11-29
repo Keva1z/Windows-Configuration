@@ -126,7 +126,9 @@ Install the following mods in Windhawk:
 ## Programming
 
 - [Git](https://git-scm.com/install/windows)
-- [VSCode](https://code.visualstudio.com/)
+- [VSCode](https://code.visualstudio.com/) / [Zed](https://zed.dev/download)
+    - **Zed** [settings.json](Zed/settings.json) file
+    - **VSCode** config will be added, if i will go back to VSCode ^^)
 - [uv](https://github.com/astral-sh/uv)
 - [Docker](https://docs.docker.com/desktop/setup/install/windows-install/)
 
