@@ -44,9 +44,7 @@ Right-click Network settings → Ethernet → DNS settings
 ### Bypasses & VPN
 
 - [Zapret](https://github.com/Flowseal/zapret-discord-youtube) by Flowseal
-    - Update the Windows **hosts** file.
-    - Copy [list-general-user](Zapret/list-general-user.txt) into the `lists` directory.
-    - Run diagnostics for all strategies and choose the one that works best for your network.
+    - [Configuration](Zapret/Readme.md)
 - [TG-WS](https://github.com/Flowseal/tg-ws-proxy) by Flowseal
     - In configuration turn on **Run on PC startup**
     - After installing **Telegram** double click on icon in tray
