@@ -34,6 +34,8 @@ Right-click Network settings → Ethernet → DNS settings
 - **IPv4:** 8.8.8.8 **/** 8.8.4.4
 - **IPv6:** 2001:4860:4860::8888 **/** 2001:4860:4860::8844
 
+**IMPORTANT NOTE:** If you in __Russia__ and playing __Roblox__ then check [Roblox CDN Patch](Zapret/Readme.md#roblox-cdn-patch)
+
 **(IPv4 & IPv6) DNS over HTTPS:** On
 
 ---
