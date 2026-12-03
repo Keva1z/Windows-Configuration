@@ -1,0 +1,66 @@
+[
+  {
+    "label": "C: Compile",
+    "command": "gcc \"$ZED_FILE\" -Wall -Wextra -std=c23 -g -o \"$ZED_STEM.exe\"",
+    "shell": {
+      "with_arguments": {
+        "title_override": "Git Bash",
+        "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+        "args": ["-login", "-i", "-c"],
+      },
+    },
+    "tags": ["C"],
+    "show_command": false,
+    "show_summary": false,
+    "hide": "on_success",
+    "reveal": "always",
+  },
+  {
+    "label": "C: Compile & Run",
+    "command": "gcc \"$ZED_FILE\" -Wall -Wextra -std=c23 -g -o \"$ZED_STEM.exe\" && clear && \"./$ZED_STEM.exe\"; status=$?; rm -f \"$ZED_STEM.exe\"; printf '\\n\\n'; exit $status",
+    "shell": {
+      "with_arguments": {
+        "title_override": "Git Bash",
+        "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+        "args": ["-login", "-i", "-c"],
+      },
+    },
+    "tags": ["C"],
+    "show_command": false,
+    "show_summary": false,
+    "hide": "never",
+    "reveal": "always",
+  },
+  {
+    "label": "C++: Compile",
+    "command": "g++ \"$ZED_FILE\" -Wall -Wextra -std=c++23 -g -o \"$ZED_STEM.exe\"",
+    "shell": {
+      "with_arguments": {
+        "title_override": "Git Bash",
+        "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+        "args": ["-login", "-i", "-c"],
+      },
+    },
+    "tags": ["C++"],
+    "show_command": false,
+    "show_summary": false,
+    "hide": "on_success",
+    "reveal": "always",
+  },
+  {
+    "label": "C++: Compile & Run",
+    "command": "g++ \"$ZED_FILE\" -Wall -Wextra -std=c++23 -g -o \"$ZED_STEM.exe\" && clear && \"./$ZED_STEM.exe\"; status=$?; rm -f \"$ZED_STEM.exe\"; printf '\\n\\n'; exit $status",
+    "shell": {
+      "with_arguments": {
+        "title_override": "Git Bash",
+        "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+        "args": ["-login", "-i", "-c"],
+      },
+    },
+    "tags": ["C++"],
+    "show_command": false,
+    "show_summary": false,
+    "hide": "never",
+    "reveal": "always",
+  },
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "label": "C: Debug",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/$ZED_STEM.exe",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "command": "gcc",
+      "args": [
+        "$ZED_FILE",
+        "-Wall",
+        "-Wextra",
+        "-std=c23",
+        "-g",
+        "-o",
+        "$ZED_WORKTREE_ROOT/$ZED_STEM.exe",
+      ],
+      "cwd": "$ZED_WORKTREE_ROOT",
+    },
+  },
+  {
+    "label": "C++: Debug",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/$ZED_STEM.exe",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "command": "g++",
+      "args": [
+        "$ZED_FILE",
+        "-Wall",
+        "-Wextra",
+        "-std=c++23",
+        "-g",
+        "-o",
+        "$ZED_WORKTREE_ROOT/$ZED_STEM.exe",
+      ],
+      "cwd": "$ZED_WORKTREE_ROOT",
+    },
+  },
+  {
+    "label": "Python: Debug",
+    "adapter": "Debugpy",
+    "request": "launch",
+    "program": "$ZED_FILE",
+    "cwd": "$ZED_WORKTREE_ROOT",
+  },
+]

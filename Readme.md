@@ -129,7 +129,10 @@ Install the following mods in Windhawk:
 
 - [Git](https://git-scm.com/install/windows)
 - [VSCode](https://code.visualstudio.com/) / [Zed](https://zed.dev/download)
-    - **Zed** [settings.json](Zed/settings.json) file
+    - **Zed**
+      - [settings.json](Zed/settings.json) file: **f1 -> "open settings file"**
+      - [tasks.json](Zed/tasks.json) file: **f1 -> "open tasks"**
+      - [debug.json](Zed/debug.json) file: **f1 -> "open debug tasks"**
     - **VSCode** config will be added, if i will go back to VSCode ^^)
 - [uv](https://github.com/astral-sh/uv)
 - [Docker](https://docs.docker.com/desktop/setup/install/windows-install/)
