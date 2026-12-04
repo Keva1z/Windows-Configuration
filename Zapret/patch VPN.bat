@@ -12,10 +12,32 @@ if %errorlevel% neq 0 (
 chcp 65001 > nul
 cd /d "%~dp0"
 
-:: Request network interface ID
-
 :INPUT_IFACE
 echo.
+echo ============================================================
+echo              PHYSICAL NETWORK INTERFACES
+echo ============================================================
+echo.
+
+:: Display physical network interfaces
+powershell -NoProfile -ExecutionPolicy Bypass -Command ^
+    "$adapters = @(Get-NetAdapter -Physical -ErrorAction SilentlyContinue | Sort-Object ifIndex);" ^
+    "if ($adapters.Count -eq 0) {" ^
+    "    Write-Host '  No physical network interfaces found.' -ForegroundColor Red;" ^
+    "} else {" ^
+    "    Write-Host ('  {0,-7} {1,-16} {2}' -f 'ID', 'STATUS', 'INTERFACE') -ForegroundColor White;" ^
+    "    Write-Host ('  ' + ('-' * 85)) -ForegroundColor DarkGray;" ^
+    "    foreach ($adapter in $adapters) {" ^
+    "        $color = if ($adapter.Status -eq 'Up') { 'Green' } else { 'DarkGray' };" ^
+    "        Write-Host ('  {0,-7}' -f $adapter.ifIndex) -NoNewline -ForegroundColor Cyan;" ^
+    "        Write-Host ('{0,-16}' -f $adapter.Status.ToUpper()) -NoNewline -ForegroundColor $color;" ^
+    "        Write-Host $adapter.InterfaceDescription -ForegroundColor White;" ^
+    "    }" ^
+    "    Write-Host ('  ' + ('-' * 85)) -ForegroundColor DarkGray;" ^
+    "}"
+
+echo.
+
 set "IFACE="
 set /p "IFACE=Enter physical interface ID: "
 
@@ -26,15 +48,15 @@ if errorlevel 1 (
     goto INPUT_IFACE
 )
 
-:: Check if the network interface exists
+:: Check if the physical network interface exists
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
     "$id = [int]::Parse('%IFACE%');" ^
-    "$adapter = Get-NetAdapter -IncludeHidden -ErrorAction SilentlyContinue | Where-Object { $_.ifIndex -eq $id };" ^
+    "$adapter = Get-NetAdapter -Physical -ErrorAction SilentlyContinue | Where-Object { $_.ifIndex -eq $id };" ^
     "if ($adapter) {" ^
     "    Write-Host (' [FOUND] ' + $adapter.Name + ' (' + $adapter.InterfaceDescription + ')') -ForegroundColor Green;" ^
     "    exit 0;" ^
     "} else {" ^
-    "    Write-Host ' [ERROR] Network interface with this ID was not found.' -ForegroundColor Red;" ^
+    "    Write-Host ' [ERROR] Physical network interface with this ID was not found.' -ForegroundColor Red;" ^
     "    exit 1;" ^
     "}"
 
@@ -49,7 +71,7 @@ echo.
 
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
     "$iface = '%IFACE%';" ^
-    "$utf8  = New-Object System.Text.UTF8Encoding($false);" ^
+    "$utf8 = New-Object System.Text.UTF8Encoding($false);" ^
     "" ^
     "$files = Get-ChildItem -Path . -Filter '*.bat' | " ^
     "         Where-Object { $_.Name -ne '%~nx0' -and $_.Name -ne 'service.bat' };" ^
