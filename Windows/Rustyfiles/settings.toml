@@ -1,0 +1,398 @@
+accent_color = ""
+adaptive_offered = true
+addons_auto_update = true
+address_commands = true
+address_real_names = false
+alternating_rows = false
+animations = "on"
+archives_open_in = "here"
+auto_update = true
+backdrop = "glass"
+background_image = '%USERPROFILE%\Pictures\wallpaper.jpg'
+background_opacity = 0.10000000149011612
+backspace_to_parent = false
+beta_updates = false
+binary_prefixes = false
+bookmarks_bar = false
+bookmarks_bar_tab_height = false
+bookmarks_live_drag = true
+browse_archives = true
+calculate_folder_sizes = false
+catch_explorer_windows = true
+command_bar_height = 0
+commandbar_on_home = false
+commandbar_on_home_explorer_look = true
+commandbar_over_list = false
+compact_items = false
+compact_menus = false
+compact_window = false
+confirm_delete = "permanentonly"
+copy_speed_limit = 0
+copy_verify = "off"
+ctrl_9_last_tab = true
+ctrl_number_tabs = true
+ctrl_wheel_layouts = false
+date_format = "application"
+decimal_sizes = false
+default_grid_size = 2
+default_group = "none"
+default_row_size = 1
+default_sort = "Name"
+default_sort_desc = false
+default_view = "adaptive"
+delete_to_bin = true
+desktop_copy_windows = false
+desktop_corner_radius = 0
+desktop_icon_control_panel = "follow"
+desktop_icon_network = "follow"
+desktop_icon_recycle_bin = "follow"
+desktop_icon_this_pc = "follow"
+desktop_icon_user_files = "follow"
+desktop_live_wallpaper = false
+desktop_show_icons = "follow"
+dialog_windows_apps = []
+directlook_enabled = true
+dock_adaptive_tone = true
+dock_all_monitors = true
+dock_app_badges = false
+dock_app_menu = true
+dock_apps_where = "all"
+dock_autohide = true
+dock_autohide_delay = 9
+dock_autohide_slide = false
+dock_autohide_windows = false
+dock_backdrop_always = false
+dock_battery_level = false
+dock_cc_hidden = []
+dock_clock_seconds = false
+dock_compact_when_thin = false
+dock_corner_radius = 24
+dock_enabled = true
+dock_gap_menu = false
+dock_hide_places = true
+dock_hover_previews = true
+dock_hypertask = false
+dock_labels = false
+dock_lively = false
+dock_lock_icons = false
+dock_magnify = "subtle"
+dock_maximized_backdrop = "off"
+dock_one_switch = true
+dock_opaque = false
+dock_own_calendar = true
+dock_own_control_centre = true
+dock_own_notifications = true
+dock_own_start = true
+dock_performance = false
+dock_pins_left = false
+dock_position = "bottom"
+dock_preview_middle_close = false
+dock_preview_size = 100
+dock_reserve = false
+dock_running_divider = false
+dock_scroll_volume = true
+dock_search = "hidden"
+dock_search_hypersearch = true
+dock_show_desktop = false
+dock_side_same = true
+dock_side_size = 100
+dock_side_tall = false
+dock_size = "small"
+dock_start_grow = true
+dock_start_main_only = false
+dock_start_recommended = true
+dock_status_hidden = []
+dock_status_order = []
+dock_switcher_hover_selects = false
+dock_thin_when_maximized = true
+dock_tray_compact = false
+dock_tray_two_rows = false
+dock_volume_preview_sound = false
+dock_weather_location = false
+donate_never = false
+donate_next_ms = 0
+donate_seen = 0
+double_click_up = true
+dual_pane_close = "right"
+dual_pane_new_tabs = false
+dual_pane_paths = true
+dual_pane_split = 0.5
+dual_pane_tab_titles = false
+dual_pane_vertical = true
+duplicates_min_mb = 1
+explorer_metrics = false
+fast_file_ops = true
+fast_recycle = true
+ferry_auto_accept_trusted = true
+ferry_enabled = false
+ferry_visibility = "trusted"
+files_first = false
+filter_arrow_navigation = false
+first_start_ms = 1796410600443
+fix_name_characters = true
+focus_new_tab = false
+folder_size_on_disk = false
+folder_sizes_everything = false
+folder_sizes_on_network = true
+folders_first = true
+font = "Comic Sans MS"
+git_integration = true
+git_path = ""
+hd_downloads = ""
+hd_own_window = true
+hd_pinned_top = false
+heatmap = false
+hg_freeze_behind = true
+hg_frost = 80
+hg_refraction = 70
+hg_saturation = 50
+hg_surface = 50
+hg_tint = 100
+hidden_drives = []
+hide_shortcut_extensions = false
+home_hidden = [
+    "tags",
+    "recent",
+]
+home_split_drives = false
+icon_theme = "windows"
+icon_theme_pack = ""
+ide_button = "gitrepos"
+ide_path = '%USERPROFILE%\AppData\Local\Programs\Zed\Zed.exe'
+index_clouds = []
+index_drives = []
+index_excluded = []
+index_hard_drives = false
+item_hover_details = true
+language = "system"
+last_tab_close = "window"
+launch_in_new_window = false
+list_columns_first = false
+list_item_width = 1
+list_thumbnails = true
+look_pictures_open = true
+menu_material = "glass"
+menu_show_all = false
+menu_side_buttons = true
+menu_windows_icons = false
+name_index = true
+new_tab_address = false
+new_tab_folder = ""
+new_tab_opens = "home"
+notify_long_ops = true
+open_after_extract = false
+open_folders_in_new_tab = false
+open_packaged_alone = false
+open_rules = []
+open_save_dialogs = true
+pages_in_new_tab = false
+palette_folder_history = true
+picker_preview_open = true
+picker_see_through = false
+picker_sidebar_rail = true
+picker_size = [
+    1100,
+    700,
+]
+pinned = [
+    '%USERPROFILE%\Desktop',
+    '%USERPROFILE%\Downloads',
+    '%USERPROFILE%\Documents',
+    '%USERPROFILE%\Pictures',
+    '%USERPROFILE%\Music',
+    '%USERPROFILE%\Videos',
+    'C:\Program Files\Zapret',
+    'E:\Projects',
+]
+plain_drag = "auto"
+preview_details = true
+preview_folder_size_on_request = false
+preview_open = true
+preview_width = 300.0
+props_size = [
+    460.0,
+    600.0,
+]
+quick_compress = "zip"
+quick_extract = "named"
+quick_search = true
+quick_search_bookmarks = true
+quick_search_keys = "alt-space"
+quick_search_recent = true
+quick_setup_clicked = ["archives"]
+quick_setup_closed = true
+recent_arrivals = true
+rename_several_in_place = false
+renderer = "auto"
+restore_session = true
+reveal_single_pane = false
+row_selection_box = true
+run_in_background = true
+scrollbar_always = false
+search_index = true
+select_on_hover = false
+select_previous_on_up = true
+sessions_in_this_window = false
+shell_desktop_cover = true
+shell_hide_taskbar = true
+shell_own_switcher = true
+shell_taskbar_fully_hidden = true
+shell_tray_host = true
+shell_win_key = true
+show_checkboxes = false
+show_dot_files = true
+show_extensions = true
+show_flatten = false
+show_hidden = false
+show_libraries = false
+show_overlays = true
+show_perf_info = false
+show_scrollbar = true
+show_statusbar = true
+show_system_files = false
+show_thumbnails = true
+show_toolbar = true
+sidebar_drive_bars = true
+sidebar_drive_free = false
+sidebar_drive_space = true
+sidebar_folded = ["network"]
+sidebar_hidden = ["tags"]
+sidebar_medium = false
+sidebar_network_drives_apart = false
+sidebar_open = true
+sidebar_rail = false
+sidebar_tree = false
+sidebar_tree_follow = true
+sidebar_user_folders = false
+sidebar_width = 232.0
+sidebar_windows_icons = false
+single_click = "never"
+smooth_scroll = true
+snip_autosave = false
+solid_cleartype = false
+sound_long_ops = false
+space_quicklook = false
+spring_folders = false
+star_asked = false
+starts = 8
+startup = "newtab"
+startup_pages = []
+state_api = false
+status_clear_hours = 0
+statusbar_media_duration = false
+sync_layout = false
+tab_close_buttons = true
+tab_shows_path = false
+tab_terminal_button = true
+tabs_fit_names = false
+tabs_reach_top = true
+terminal_path = "wt.exe"
+terminal_profile = ""
+text_editor_path = ""
+theme = "system"
+theme_folder = ""
+thumb_app_badge = false
+thumb_disk_cache = true
+tile_name_lines = 2
+tile_size_line = false
+tip_answered_ms = 0
+tips_done = []
+tips_off = false
+tips_waiting = ["archives"]
+toolbar_accent_icons = false
+toolbar_extra = []
+toolbar_hidden = []
+toolbar_icon_size = "medium"
+toolbar_windows_icons = false
+transfer_progress = "statusbar"
+type_to_filter = false
+type_to_search = false
+video_badge = true
+video_badge_corner = false
+warn_extension_change = true
+web_search = "google"
+window_display = [
+    "78692035-3a04-52f3-a2bf-1133155ae828",
+    [
+    364.0,
+    107.0,
+],
+]
+windows_file_explorer_theme = false
+windows_placeholder_icons = false
+wsl_drop_zone = false
+
+[columns]
+created = false
+extra_widths = [
+    130,
+    120,
+    150,
+]
+git = true
+git_author = false
+git_date = false
+git_hash = false
+git_message = false
+git_widths = [
+    240,
+    130,
+    140,
+    90,
+]
+kind = true
+modified = true
+order = []
+size = true
+sync = true
+tags = true
+widths = [
+    150,
+    150,
+    150,
+    100,
+]
+
+[convert_defaults]
+
+[copy_disk_kinds]
+
+[dialog_last_folders]
+"brave.exe" = '%USERPROFILE%\AppData\Local\rustyfiles\addons\hyperdownload\extension'
+"luxurygram.exe" = '%USERPROFILE%\Pictures'
+"rustyfiles.exe" = 'E:\Projects\Windows Config\Windows\Rustyfiles'
+"zed.exe" = 'E:\Projects\Fear Selfbot'
+
+[folder_aliases]
+
+[keybindings]
+
+[menu]
+always_classic = false
+compress = true
+convert = true
+convert_ring = true
+copy_path = true
+create_shortcut = true
+hidden_commands = []
+home_recent_own_menu = false
+move_to = false
+open = true
+open_in_background_tab = false
+open_in_new_tab = true
+open_in_new_window = true
+pin = true
+prefer_classic_commands = false
+prepare_on_hover = false
+print = false
+program_commands = "both"
+properties = true
+refresh = true
+select = true
+send_to = true
+shelf = true
+shell_submenu = true
+shift_classic = false
+show_hidden = true
+tags = false
+terminal = true

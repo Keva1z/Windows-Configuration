@@ -55,6 +55,13 @@ Right-click Network settings → Ethernet → DNS settings
 
 ---
 
+#### Rustyfiles
+
+- [Rustyfiles (Download)](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe)
+  - [Configuration & About](Windows/Rustyfiles/Readme.md)
+
+---
+
 #### Windhawk
 
 - [Windhawk](https://ramensoftware.com/downloads/windhawk_setup.exe)
