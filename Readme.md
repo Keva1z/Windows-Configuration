@@ -102,6 +102,12 @@ Install the following mods in Windhawk:
 
 ---
 
+#### Dota
+
+- [Dota Config](Dota/Readme.md)
+
+---
+
 #### Minecraft
 
 - [Prism Launcher](https://prismlauncher.org/download/windows/)
